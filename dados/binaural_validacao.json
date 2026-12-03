@@ -1,0 +1,73 @@
+{
+  "iem_commit": "6e861ea3c3378ac9c97862991644a99e953f60ee",
+  "ir_sha256": "baf2f8929e739550891cb936750cd6cd434b208d6fed004c3c613734f6c08132",
+  "ir_original_rate": 44100,
+  "ir_resampled_length": 257,
+  "common_gain_db": 12.064420508253155,
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "renderings": [
+    {
+      "degrees": 0,
+      "frames": 4169088,
+      "duration_s": 86.856,
+      "rms_dbfs": [
+        -28.706724966347462,
+        -28.772681683745272
+      ],
+      "peak_dbfs": -4.819936782392367,
+      "sha256": "c030450ce81e3d96acfdfc6a8102dc6d825850977e8eac1960381ab7b09d3b05"
+    },
+    {
+      "degrees": 90,
+      "frames": 4169088,
+      "duration_s": 86.856,
+      "rms_dbfs": [
+        -28.332051136566847,
+        -28.496897374922607
+      ],
+      "peak_dbfs": -3.630043943809617,
+      "sha256": "9d142c93f08a342009c51de03077fbc9af30f4fffbd3f6952ed8c2f8113c4405"
+    },
+    {
+      "degrees": 180,
+      "frames": 4169088,
+      "duration_s": 86.856,
+      "rms_dbfs": [
+        -28.84953295455849,
+        -28.63316976528955
+      ],
+      "peak_dbfs": -4.3100080440127,
+      "sha256": "934f3a57ec5aba72535013f9f8def6ff7c69f7c22df1f17191733972a83d723b"
+    },
+    {
+      "degrees": 270,
+      "frames": 4169088,
+      "duration_s": 86.856,
+      "rms_dbfs": [
+        -28.476188981387978,
+        -28.39908835511624
+      ],
+      "peak_dbfs": -2.9999995180030155,
+      "sha256": "a65802cc33285dd2c742187510865eb709d95e3282a02088c3c70ab4b4a4f88f"
+    }
+  ],
+  "synthetic_front_tests": [
+    {
+      "degrees": 0,
+      "L_minus_R_energy_db": 0.0
+    },
+    {
+      "degrees": 90,
+      "L_minus_R_energy_db": 8.519579333482781
+    },
+    {
+      "degrees": 180,
+      "L_minus_R_energy_db": 0.0
+    },
+    {
+      "degrees": 270,
+      "L_minus_R_energy_db": -8.519579333482781
+    }
+  ]
+}

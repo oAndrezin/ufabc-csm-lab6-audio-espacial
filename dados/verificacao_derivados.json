@@ -1,0 +1,23 @@
+[
+  {
+    "file": "Estereo_Largura50.wav",
+    "frames": 9734634,
+    "channels": 2,
+    "sample_rate": 44100,
+    "peak": 0.28977203369140625,
+    "rms_dbfs": [
+      -32.20567750403101,
+      -34.422205295699875
+    ]
+  },
+  {
+    "file": "Estereo_Mono.wav",
+    "frames": 9734634,
+    "channels": 1,
+    "sample_rate": 44100,
+    "peak": 0.2599198818206787,
+    "rms_dbfs": [
+      -33.53166043372849
+    ]
+  }
+]
